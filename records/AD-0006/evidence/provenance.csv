@@ -1,0 +1,7 @@
+exposure,utc,station,detector,filter,program,PI,observer,team,exposure_seconds
+1570504,2012-09-12T14:58:47.682Z,568,ccd27,r.MP9601,12BH07,J. Patrick Henry,Peter Forshay,QSO Team,498.076
+1570505,2012-09-12T15:08:00.639Z,568,ccd27,r.MP9601,12BH07,J. Patrick Henry,Peter Forshay,QSO Team,498.087
+1571878,2012-09-19T12:33:39.114Z,568,ccd28,i.MP9702,12BH07,J. Patrick Henry,Lisa Wells,QSO Team,560.093
+1571879,2012-09-19T12:43:47.139Z,568,ccd28,i.MP9702,12BH07,J. Patrick Henry,Lisa Wells,QSO Team,560.114
+1571881,2012-09-19T13:04:03.742Z,568,ccd28,i.MP9702,12BH07,J. Patrick Henry,Lisa Wells,QSO Team,560.124
+1571884,2012-09-19T13:34:30.460Z,568,ccd28,i.MP9702,12BH07,J. Patrick Henry,Lisa Wells,QSO Team,560.135
