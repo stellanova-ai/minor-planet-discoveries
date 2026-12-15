@@ -1,0 +1,7 @@
+AD-0010  /  EVIDENCE COMMITMENT
+Author      Arius Desai
+Version     1
+Algorithm   SHA-256
+Digest      99a4f2a8f01cc77af8911080b23c43b0d9141b6ba1d29b6ea0c517ba89c0c355
+Signed UTC  2026-12-15T17:18:55.380Z
+Authority   FreeTSA RFC 3161
