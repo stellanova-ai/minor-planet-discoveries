@@ -1,0 +1,11 @@
+AD-0007    /    EVIDENCE COMMITMENT
+Proposed minor-planet candidate
+
+Author       Arius Desai
+Version      1
+Algorithm    SHA-256
+Digest       daba1b42d60a9f64211479ac8b209493b7e6337c686669821cba8880a771998e
+Signed UTC   2026-12-15T17:19:12.891Z
+Authority    FreeTSA RFC 3161
+
+The digest identifies the exact evidence archive for record AD-0007.
