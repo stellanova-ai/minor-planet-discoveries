@@ -1,0 +1,9 @@
+{
+  "record": "AD-0007",
+  "sha256": "daba1b42d60a9f64211479ac8b209493b7e6337c686669821cba8880a771998e",
+  "signed_utc": "2026-12-15T17:19:12.891Z",
+  "query_sha256": "58a55cafa96eca4d77f899ab13e47e7ae1da3c0515764e17765ff67d1322b1b9",
+  "token_sha256": "2ff7868ada8d47047d8a366d76a50b861f38dd0709efe79a4d1e7f87912e80b0",
+  "authority": "FreeTSA RFC 3161",
+  "archive": "AD-0007-evidence.zip"
+}

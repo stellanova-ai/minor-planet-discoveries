@@ -12,7 +12,7 @@ A register of minor-planet identifications and supporting evidence. Each entry c
 | [AD-0004](records/AD-0004/README.md) | Arius Desai | Proposed identification |
 | [AD-0005](records/AD-0005/README.md) | Arius Desai | Proposed cross-apparition association |
 | [AD-0006](records/AD-0006/README.md) | Arius Desai | Proposed cross-apparition association |
-| [AD-0007](records/AD-0007/README.md) | Arius Desai | Evidence commitment |
+| [AD-0007](records/AD-0007/README.md) | Arius Desai | Archival candidate |
 | [AD-0008](records/AD-0008/README.md) | Arius Desai | Proposed cross-apparition association |
 | [AD-0009](records/AD-0009/README.md) | Arius Desai | Proposed cross-apparition association |
 | [AD-0010](records/AD-0010/README.md) | Arius Desai | Archival main-belt candidate |

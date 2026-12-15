@@ -1,0 +1,10 @@
+AD-0007 scientific record
+
+Arius Desai
+
+Evidence SHA-256 daba1b42d60a9f64211479ac8b209493b7e6337c686669821cba8880a771998e
+FreeTSA signed UTC 2026-12-15T17:19:12.891Z
+Immutable digest commitment UTC 2026-12-15T17:22:50Z
+Commitment release https://github.com/stellanova-ai/minor-planet-discoveries/releases/tag/AD-0007-v1
+The MPC acknowledged intake of the W84 and T14 observation batch at 2026-12-15T17:23:09.671Z UTC.
+The GitHub release metadata records the publication time of this scientific record.
