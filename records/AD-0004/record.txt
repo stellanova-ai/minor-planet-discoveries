@@ -1,0 +1,15 @@
+AD-0004    /    EVIDENCE COMMITMENT
+Proposed minor-planet identification and archival astrometry
+
+Author       Arius Desai
+Version      1
+Algorithm    SHA-256
+Digest       5073c99e2f3724876fe557951bbbc7378c2bc82155e8ee28a7319235095ad9ec
+
+This digest identifies the exact evidence archive for record AD-0004.
+AD-0004 is an author-assigned record identifier.
+
+Arius Desai asserts authorship of the proposed identification and orbital
+reconstruction. Arius Desai expressly reserves all claims to priority,
+discovery credit and eligibility to propose a name under the applicable
+MPC and IAU rules.
