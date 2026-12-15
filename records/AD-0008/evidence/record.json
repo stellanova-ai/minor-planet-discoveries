@@ -1,0 +1,17 @@
+{
+  "record": "AD-0008",
+  "author": "Arius Desai",
+  "stage": "proposed cross-apparition association",
+  "w84_count": 16,
+  "w84_nights": 4,
+  "prior_count": 2,
+  "prior_labels": "MB8787",
+  "days": 6667.15538118278,
+  "radial_rms_as": 0.1825357518729079,
+  "itf_source": "https://minorplanetcenter.net/iau/ITF/itf.txt.gz",
+  "itf_release_utc": "Tue, 15 Dec 2026 15:27:18 GMT",
+  "itf_sha256": "846488cd0f39f21b17b9c1746824bd6afd3a1ab3189547092bf435cfb211f0f2",
+  "draft_xml_sha256": "2cdd7df7472fb42fe1130a9b8a5532aa287dcdad52e2a9602611397344f662ad",
+  "fit": "archival_plus_original",
+  "orbit_basis": "topocentric optical directions, DE440 and ASSIST/IAS15 with light time"
+}
