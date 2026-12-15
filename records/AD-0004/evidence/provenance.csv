@@ -1,0 +1,19 @@
+exposure,station,observatory,telescope,program,observers,measurer,archive_filename,integration_s,band,astrometric_catalog
+858866-10,568,Mauna Kea,CFHT MegaPrime / MegaCam,06AL03,T. George,Arius Desai,858866p.fits.fz,110.046,r,Gaia DR3
+858894-10,568,Mauna Kea,CFHT MegaPrime / MegaCam,06AL03,T. George,Arius Desai,858894p.fits.fz,110.046,r,Gaia DR3
+410936-S6,W84,Cerro Tololo-DECam,"Victor M. Blanco Telescope, DECam",2015A-0608,L. Galbany / T. de Jaeger / A. K. Vivas,Arius Desai,c4d_150217_040516_ooi_g_ls9.fits.fz,86.0,g,Gaia DR3
+410992-S6,W84,Cerro Tololo-DECam,"Victor M. Blanco Telescope, DECam",2015A-0608,L. Galbany / T. de Jaeger / A. K. Vivas,Arius Desai,c4d_150217_060911_ooi_g_ls9.fits.fz,86.0,g,Gaia DR3
+411076-S6,W84,Cerro Tololo-DECam,"Victor M. Blanco Telescope, DECam",2015A-0608,L. Galbany / T. de Jaeger / A. K. Vivas,Arius Desai,c4d_150217_085601_ooi_g_ls9.fits.fz,86.0,g,Gaia DR3
+411276-S5,W84,Cerro Tololo-DECam,"Victor M. Blanco Telescope, DECam",2015A-0608,L. Galbany / T. de Jaeger,Arius Desai,c4d_150218_022313_ooi_g_ls9.fits.fz,86.0,g,Gaia DR3
+411326-S5,W84,Cerro Tololo-DECam,"Victor M. Blanco Telescope, DECam",2015A-0608,L. Galbany / T. de Jaeger,Arius Desai,c4d_150218_040016_ooi_g_ls9.fits.fz,86.0,g,Gaia DR3
+411376-S5,W84,Cerro Tololo-DECam,"Victor M. Blanco Telescope, DECam",2015A-0608,L. Galbany / T. de Jaeger,Arius Desai,c4d_150218_053840_ooi_g_ls9.fits.fz,86.0,g,Gaia DR3
+411427-S5,W84,Cerro Tololo-DECam,"Victor M. Blanco Telescope, DECam",2015A-0608,L. Galbany / T. de Jaeger,Arius Desai,c4d_150218_071959_ooi_g_ls9.fits.fz,86.0,g,Gaia DR3
+411477-S5,W84,Cerro Tololo-DECam,"Victor M. Blanco Telescope, DECam",2015A-0608,L. Galbany / T. de Jaeger,Arius Desai,c4d_150218_085852_ooi_g_ls9.fits.fz,86.0,g,Gaia DR3
+411729-S5,W84,Cerro Tololo-DECam,"Victor M. Blanco Telescope, DECam",2015A-0608,L. Galbany / T. de Jaeger,Arius Desai,c4d_150219_035719_ooi_g_ls9.fits.fz,86.0,g,Gaia DR3
+411829-S4,W84,Cerro Tololo-DECam,"Victor M. Blanco Telescope, DECam",2015A-0608,L. Galbany / T. de Jaeger,Arius Desai,c4d_150219_071530_ooi_g_ls9.fits.fz,86.0,g,Gaia DR3
+424080-S11,W84,Cerro Tololo-DECam,"Victor M. Blanco Telescope, DECam",2015A-0615,L. Cicuéndez,Arius Desai,c4d_150322_023943_ooi_g_ls10.fits.fz,300.0,g,Gaia DR3
+424081-S11,W84,Cerro Tololo-DECam,"Victor M. Blanco Telescope, DECam",2015A-0615,L. Cicuéndez,Arius Desai,c4d_150322_024512_ooi_g_ls10.fits.fz,300.0,g,Gaia DR3
+424082-S11,W84,Cerro Tololo-DECam,"Victor M. Blanco Telescope, DECam",2015A-0615,L. Cicuéndez,Arius Desai,c4d_150322_025040_ooi_g_ls10.fits.fz,300.0,g,Gaia DR3
+424083-S11,W84,Cerro Tololo-DECam,"Victor M. Blanco Telescope, DECam",2015A-0615,L. Cicuéndez,Arius Desai,c4d_150322_025608_ooi_g_ls10.fits.fz,300.0,g,Gaia DR3
+424084-S11,W84,Cerro Tololo-DECam,"Victor M. Blanco Telescope, DECam",2015A-0615,L. Cicuéndez,Arius Desai,c4d_150322_030457_ooi_r_ls10.fits.fz,500.0,r,Gaia DR3
+424085-S11,W84,Cerro Tololo-DECam,"Victor M. Blanco Telescope, DECam",2015A-0615,L. Cicuéndez,Arius Desai,c4d_150322_031344_ooi_r_ls10.fits.fz,500.0,r,Gaia DR3

@@ -1,0 +1,10 @@
+record_id,positions,epoch_jd_tdb,frame,element,unit,nominal
+AD-0004,18,2457071.5,Heliocentric J2000.0 ecliptic,a,au,3.0432678737
+AD-0004,18,2457071.5,Heliocentric J2000.0 ecliptic,e,1,0.0851046764
+AD-0004,18,2457071.5,Heliocentric J2000.0 ecliptic,i,deg,13.5167914499
+AD-0004,18,2457071.5,Heliocentric J2000.0 ecliptic,Omega,deg,316.6290289097
+AD-0004,18,2457071.5,Heliocentric J2000.0 ecliptic,omega,deg,248.2144047046
+AD-0004,18,2457071.5,Heliocentric J2000.0 ecliptic,M,deg,320.1134340578
+AD-0004,18,2457071.5,Heliocentric J2000.0 ecliptic,q,au,2.7842715462
+AD-0004,18,2457071.5,Heliocentric J2000.0 ecliptic,Q,au,3.3022642011
+AD-0004,18,2457071.5,Heliocentric J2000.0 ecliptic,P,yr,5.3090702787
