@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this register when referring to its records."
+type: dataset
+title: "Minor Planet Discoveries"
+authors:
+  - family-names: "Desai"
+    given-names: "Arius"
+version: "1.0.0"

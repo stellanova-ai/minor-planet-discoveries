@@ -1,0 +1,13 @@
+# Minor Planet Discoveries
+
+**Arius Desai**
+
+A register of minor-planet identifications and supporting evidence. Each entry carries a permanent author-assigned record identifier.
+
+| Record | Author | Status |
+|---|---|---|
+| [AD-0001](records/AD-0001/record.txt) | Arius Desai | Evidence commitment |
+
+The SHA-256 digest binds each record to a specific evidence archive. The Minor Planet Center assigns official designations and discovery credit.
+
+Arius Desai asserts authorship of the proposed identification and orbital reconstruction. Arius Desai expressly reserves all claims to priority, discovery credit and eligibility to propose a name under the applicable MPC and IAU rules.
