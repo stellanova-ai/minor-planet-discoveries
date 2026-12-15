@@ -1,0 +1,41 @@
+{
+  "record": "AD-0010",
+  "author": "Arius Desai",
+  "observatory": "W84",
+  "instrument": "Blanco 4 m / DECam",
+  "programme": "2015A-0608",
+  "positions": 12,
+  "dates": {
+    "2015-02-17": 4,
+    "2015-02-18": 4,
+    "2015-02-19": 4
+  },
+  "nominal_orbit": {
+    "span_hours": 51.16672081500292,
+    "rms": 0.052197521073482134,
+    "worst": 0.10709928704874645,
+    "r_sun": 2.568864763550226,
+    "range_geo_site": 1.6071082706441941,
+    "axis_est": 2.6716553127273492,
+    "ecc_est": 0.14448456500825346,
+    "perihelion_au": 2.285642357015949,
+    "inclination_ecliptic_deg": 10.05897329554617,
+    "epoch": 2457071.7431803574
+  },
+  "timestamp_standard": "UTC for measured observations",
+  "astrometry": "Gaia DR3, measured mid-exposure direction",
+  "photometry": "DECam g, AB natural system",
+  "historical_screen": {
+    "current_isolated_file_utc": "Tue, 15 Dec 2026 16:30:10 GMT",
+    "dates": 200,
+    "viable_joint_fits": 0,
+    "tested_joint_fits": 22
+  },
+  "analysis_checks": {
+    "maximum_difference_between_profiles_arcsec": 0.023732350633361425,
+    "common_skies": 631,
+    "both_sign_exceedances": 0
+  },
+  "affiliation": "Independent archival reduction",
+  "status": "archival main-belt candidate"
+}

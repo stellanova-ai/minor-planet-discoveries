@@ -1,0 +1,24 @@
+{
+  "du17_offset_after_translation": {
+    "JPL-NUMBR.gz": {
+      "east": 1.594705400911165,
+      "north": -0.9937103944184678,
+      "residual_rms_as": 0.02684331423997887
+    },
+    "MPCORB.gz": {
+      "east": 1.5414651639026677,
+      "north": -0.9702692328591667,
+      "residual_rms_as": 0.02683547301025961
+    }
+  },
+  "max_clock_error_s": 0.001000000001205592,
+  "maximum_as": 0.09439214296770777,
+  "measured_against": "MPC archived W84 positions from the same exposures",
+  "n": 6,
+  "nights": {
+    "2015-02-17": 3,
+    "2015-02-19": 3
+  },
+  "object": "2015 DP355",
+  "rms_as": 0.06464171042503983
+}

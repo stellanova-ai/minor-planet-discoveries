@@ -1,0 +1,17 @@
+{
+  "catalogs": {
+    "JPL-NUMBR.gz": {
+      "maximum": 1.929474757028363,
+      "rms": 1.8791666225865795
+    },
+    "MPCORB.gz": {
+      "maximum": 1.871646669875233,
+      "rms": 1.8216087015936364
+    }
+  },
+  "measurement_hash": "8db928f1918f1f983383d7eafef2f61ee5e42505ef7a475aecc57f98cd5c4f1c",
+  "n": 12,
+  "object": "(721749) 2004 DU17",
+  "program": "2015A-0608",
+  "uncertainties": "catalog predicted, no orbital fit of image measurements"
+}
