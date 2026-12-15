@@ -1,0 +1,10 @@
+AD-0006    /    EVIDENCE COMMITMENT
+Proposed minor-planet association
+
+Author       Arius Desai
+Version      1
+Algorithm    SHA-256
+Digest       cf917700481fb87c7411de7836e23b60fb73572be4f08740dd48f39317b94b7c
+
+This digest identifies the exact evidence archive for record AD-0006.
+AD-0006 is an author-assigned record identifier.
