@@ -10,6 +10,7 @@ A register of minor-planet identifications and supporting evidence. Each entry c
 | [AD-0002](records/AD-0002/README.md) | Arius Desai | Proposed identification |
 | [AD-0003](records/AD-0003/README.md) | Arius Desai | Proposed identification |
 | [AD-0004](records/AD-0004/README.md) | Arius Desai | Proposed identification |
+| [AD-0005](records/AD-0005/record.txt) | Arius Desai | Evidence commitment |
 
 The SHA-256 digest binds each record to a specific evidence archive. The Minor Planet Center assigns official designations and discovery credit.
 

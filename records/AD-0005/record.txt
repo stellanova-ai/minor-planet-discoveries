@@ -1,0 +1,15 @@
+AD-0005    /    EVIDENCE COMMITMENT
+Proposed minor-planet association
+
+Author       Arius Desai
+Version      1
+Algorithm    SHA-256
+Digest       f35a0f9cb3af51ba2f9a2339d1d0d8128ecff27ae1dd5afeddff76506aba7a6a
+
+This digest identifies the exact evidence archive for record AD-0005.
+AD-0005 is an author-assigned record identifier.
+
+Arius Desai asserts authorship of the proposed association and orbital
+reconstruction. Arius Desai expressly reserves all claims to priority,
+discovery credit and eligibility to propose a name under the applicable
+MPC and IAU rules.
