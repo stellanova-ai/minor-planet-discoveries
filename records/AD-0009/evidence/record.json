@@ -1,0 +1,17 @@
+{
+  "record": "AD-0009",
+  "author": "Arius Desai",
+  "stage": "proposed cross-apparition association",
+  "w84_count": 15,
+  "w84_nights": 3,
+  "prior_count": 12,
+  "prior_labels": "MB7855, H395609, P22kwlc and P12kWlA",
+  "days": 9307.157983883939,
+  "radial_rms_as": 0.15607179614715244,
+  "itf_source": "https://minorplanetcenter.net/iau/ITF/itf.txt.gz",
+  "itf_release_utc": "Tue, 15 Dec 2026 15:27:18 GMT",
+  "itf_sha256": "846488cd0f39f21b17b9c1746824bd6afd3a1ab3189547092bf435cfb211f0f2",
+  "draft_xml_sha256": "84b0965eac123ebce86bb235e1422cdab2c24a5bd343d93ed524205e575a975b",
+  "fit": "archival_plus_original",
+  "orbit_basis": "topocentric optical directions, DE440 and ASSIST/IAS15 with light time"
+}
