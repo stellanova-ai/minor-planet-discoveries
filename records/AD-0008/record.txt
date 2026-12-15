@@ -1,0 +1,11 @@
+AD-0008    /    EVIDENCE COMMITMENT
+Proposed minor-planet association
+
+Author       Arius Desai
+Version      1
+Algorithm    SHA-256
+Digest       0e8d7a86822f5de18c47613a53fab97aafc520a2418362ba1ed3a2683177109e
+Signed UTC   2026-12-15T15:57:30.356Z
+Authority    FreeTSA RFC 3161
+
+The digest identifies the exact evidence archive for record AD-0008.
