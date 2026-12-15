@@ -1,0 +1,32 @@
+{
+  "record": "AD-0005",
+  "author": "Arius Desai",
+  "title": "A proposed second apparition of RL00jqP",
+  "status": "Proposed cross-apparition association",
+  "previous_observer_label": "RL00jqP",
+  "observatory": "Vera C. Rubin Observatory",
+  "station": "X05",
+  "observations": 17,
+  "nights": 11,
+  "first_utc": "2025-07-18T07:12:18.313000Z",
+  "last_utc": "2026-11-12T00:24:42.717788Z",
+  "earlier_reports": 12,
+  "later_alerts": 5,
+  "arc_days": 481.71694911876693,
+  "radial_rms_arcsec": 0.18022735816857546,
+  "maximum_arcsec": 0.42823627835016287,
+  "orbit": {
+    "epoch": 2460902.5,
+    "arg_pericenter": 242.17806705951648,
+    "eccentricity": 0.7435920106301441,
+    "inclination": 25.461254642436867,
+    "lon_asc_node": 155.28084221057227,
+    "pericenter_distance": 31.015768089579232,
+    "pericenter_time": 2468830.3153082076
+  },
+  "origin": "heliocenter",
+  "frame": "ecliptic J2000",
+  "epoch_and_perihelion_times": "JD TDB",
+  "angle_unit": "degree",
+  "distance_unit": "au"
+}
