@@ -1,0 +1,5 @@
+AD-0013
+Arius Desai
+SHA-256
+Scientific archive  3de679f85c2bde107fb256fd975b5809d6a0bcfcc656f34572ad9d697e3cd23d
+MPC observation file  a4f9a71ca92885de4d3380fdb0c8aef55705cdd1cd80a3192b33da8c95bce0f4
