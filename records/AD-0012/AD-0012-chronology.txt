@@ -1,0 +1,11 @@
+AD-0012 | Arius Desai
+RFC 3161 timestamp (UTC)       2026-12-17T12:34:33.705Z
+Immutable commitment (UTC)     2026-12-17T12:34:52Z
+MPC acknowledgment (UTC)       2026-12-17T12:35:09.290Z
+Commitment URL                 https://github.com/stellanova-ai/minor-planet-discoveries/releases/tag/AD-0012-v1
+Commitment SHA-256             74003728dd9e03c8d89ab3a3608c5c6c57c2ec3bec473514fbc388cc405c4797
+Scientific archive SHA-256     0162c07a68e809c896f4d973888d74042772035eba667b7cd6c589663761d06c
+Observation file SHA-256       2eafe16de4275a8f3b0641eb46a864670c6fc59a14946cc10d7490e9afc91652
+
+The Minor Planet Center acknowledged receipt of the five W84 measurements.
+Formal designation and discovery credit remain subject to MPC review.

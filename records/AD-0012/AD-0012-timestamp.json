@@ -1,0 +1,14 @@
+{
+  "record": "AD-0012",
+  "authority": "FreeTSA",
+  "format": "RFC 3161",
+  "signed_utc": "2026-12-17T12:34:33.705Z",
+  "subject": "record.txt",
+  "commitment_sha256": "74003728dd9e03c8d89ab3a3608c5c6c57c2ec3bec473514fbc388cc405c4797",
+  "scientific_archive_sha256": "0162c07a68e809c896f4d973888d74042772035eba667b7cd6c589663761d06c",
+  "mpc_xml_sha256": "2eafe16de4275a8f3b0641eb46a864670c6fc59a14946cc10d7490e9afc91652",
+  "timestamp_request_sha256": "e85d080be00e7a22f3b24152c05c00183eb3fd5ac686c8a8ff404cf904dc8021",
+  "timestamp_response_sha256": "cf4ce9fc3ba0d6c14722ed266943bfe32f987cdfcc0e4e1fc18b8dd75fb496a1",
+  "authority_root_sha256": "2151b61137ffa86bf664691ba67e7da0b19f98c758e3d228d5d8ebf27e044438",
+  "authority_signer_sha256": "8bfb0305bb64e2571ca507552ef3245cb1c2fee8728e0ff8689225081ea13467"
+}
