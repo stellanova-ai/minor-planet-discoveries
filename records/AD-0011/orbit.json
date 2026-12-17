@@ -1,0 +1,31 @@
+{
+  "author": "Arius Desai",
+  "cartesian_frame": "Heliocentric ICRS equatorial axes",
+  "elements": {
+    "a_au": 2.441159230502695,
+    "argument_of_perihelion_deg": 320.2102940244322,
+    "ascending_node_deg": 314.84736903905855,
+    "e": 0.13827096833149777,
+    "i_deg": 4.463096248490214,
+    "mean_anomaly_deg": 18.250122441091992,
+    "q_au": 2.1036177798497135
+  },
+  "epoch_jd_tdb": 2461218.8217601203,
+  "maximum_arcsec": 0.2128177969098933,
+  "n_observations": 18,
+  "osculating_frame": "Heliocentric mean ecliptic J2000.0",
+  "position_au": [
+    1.0393257628019623,
+    -1.6836471693931414,
+    -0.7785178497261558
+  ],
+  "radial_rms_arcsec": 0.0865006062144298,
+  "record": "AD-0011",
+  "span_days": 4420.461784709711,
+  "status": "Proposed association",
+  "velocity_au_per_day": [
+    0.01120728749254861,
+    0.004712656358198111,
+    0.0030513983044277784
+  ]
+}
