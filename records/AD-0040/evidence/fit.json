@@ -1,0 +1,33 @@
+{
+  "a": 3.0741194079043113,
+  "author": "Arius Desai",
+  "case": "MVcH431",
+  "dates": 4,
+  "e": 0.056310630190023275,
+  "end": "2026-11-11",
+  "epoch_jd_tdb": 2461355.069837221,
+  "i": 15.201887832380358,
+  "labels": [
+    "MVcH431",
+    "OVc0934",
+    "MVe8828",
+    "OVf3984"
+  ],
+  "note": "This short arc constrains the observed path more tightly than the long-term orbit. More observing dates would help distinguish nearby solutions.",
+  "pair_total": 0,
+  "pairs": 0,
+  "peak": 0.3050528262161763,
+  "q": 2.9010138067658384,
+  "r": 2.9100156268526147,
+  "record": "AD-0040",
+  "reports": 15,
+  "rms": 0.15366565394630302,
+  "single_total": 4,
+  "singles": 4,
+  "span_days": 4.136793999932706,
+  "start": "2026-11-07",
+  "test_note": "The largest measured prediction error came from withholding Nov 7. Its peak was 0.366″. Paired omissions were not run on this four-date sample.",
+  "title": "MVcH431 across 4 dates at Lenghu",
+  "worst_pair": 0,
+  "worst_single": 0.3657151636168146
+}
