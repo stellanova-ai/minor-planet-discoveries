@@ -1,0 +1,33 @@
+{
+  "a": 3.1085588606901777,
+  "author": "Arius Desai",
+  "case": "IUf1797",
+  "dates": 4,
+  "e": 0.09088917213031898,
+  "end": "2026-10-09",
+  "epoch_jd_tdb": 2461319.214196163,
+  "i": 9.73158550966786,
+  "labels": [
+    "IUf1797",
+    "MTAN436",
+    "MT9L863",
+    "MT8L972"
+  ],
+  "note": "The measurements span 5.27 days. This short arc leaves the long-term trajectory uncertain. Additional dates would test the linkage beyond the reported interval.",
+  "pair_total": 0,
+  "pairs": 0,
+  "peak": 0.33707421433630225,
+  "q": 2.82602451932368,
+  "r": 2.940322388979889,
+  "record": "AD-0047",
+  "reports": 9,
+  "rms": 0.2106653976439849,
+  "single_total": 4,
+  "singles": 4,
+  "span_days": 5.269175999797881,
+  "start": "2026-10-04",
+  "test_note": "The largest measured prediction error came from withholding Oct 9. Its peak was 1.812″. Paired omissions were not run on this four-date sample.",
+  "title": "Four dates from Haleakala and Lenghu",
+  "worst_pair": 0,
+  "worst_single": 1.8116692613834944
+}
