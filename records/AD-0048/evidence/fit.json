@@ -1,0 +1,33 @@
+{
+  "a": 2.7366768365440883,
+  "author": "Arius Desai",
+  "case": "P22tU2H",
+  "dates": 4,
+  "e": 0.2190041043371779,
+  "end": "2026-12-19",
+  "epoch_jd_tdb": 2461392.76134703,
+  "i": 9.092038360377245,
+  "labels": [
+    "CF5TT62",
+    "P22tpX1",
+    "P22tU2H",
+    "CFA3ZD2"
+  ],
+  "note": "The measurements span 11.83 days. This short arc leaves the long-term trajectory uncertain. Additional dates would test the linkage beyond the reported interval.",
+  "pair_total": 0,
+  "pairs": 0,
+  "peak": 0.3707629210083819,
+  "q": 2.137333377096449,
+  "r": 2.15539539065401,
+  "record": "AD-0048",
+  "reports": 13,
+  "rms": 0.17053160559350578,
+  "single_total": 4,
+  "singles": 4,
+  "span_days": 11.828389000147581,
+  "start": "2026-12-07",
+  "test_note": "The largest measured prediction error came from withholding Dec 19. Its peak was 0.440″. Paired omissions were not run on this four-date sample.",
+  "title": "A short arc from Haleakala and Mt. Lemmon",
+  "worst_pair": 0,
+  "worst_single": 0.4400992864517059
+}
