@@ -1,0 +1,33 @@
+{
+  "a": 3.0180730754287697,
+  "author": "Arius Desai",
+  "case": "MTCQ622",
+  "dates": 4,
+  "e": 0.1034985692960038,
+  "end": "2026-10-18",
+  "epoch_jd_tdb": 2461327.1243018988,
+  "i": 9.584354484148093,
+  "labels": [
+    "MUIH445",
+    "MTCQ622",
+    "MUIH445",
+    "MUHI496"
+  ],
+  "note": "The measurements span 7.06 days. This short arc leaves the long-term trajectory uncertain. Additional dates would test the linkage beyond the reported interval.",
+  "pair_total": 0,
+  "pairs": 0,
+  "peak": 0.3162201407476117,
+  "q": 2.705706830091102,
+  "r": 3.0600698795967163,
+  "record": "AD-0053",
+  "reports": 8,
+  "rms": 0.1509136747755179,
+  "single_total": 4,
+  "singles": 4,
+  "span_days": 7.05841499986127,
+  "start": "2026-10-11",
+  "test_note": "The largest measured prediction error came from withholding Oct 18. Its peak was 1.922″. Paired omissions were not run on this four-date sample.",
+  "title": "MTCQ622 over four October dates",
+  "worst_pair": 0,
+  "worst_single": 1.921539168252399
+}
