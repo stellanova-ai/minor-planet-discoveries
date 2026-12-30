@@ -1,0 +1,33 @@
+{
+  "a": 2.728559054414253,
+  "author": "Arius Desai",
+  "case": "MVbE404",
+  "dates": 4,
+  "e": 0.09111520815611625,
+  "end": "2026-11-11",
+  "epoch_jd_tdb": 2461354.9996597357,
+  "i": 3.3184209615249256,
+  "labels": [
+    "MVbE404",
+    "MVcD817",
+    "MVeD384",
+    "MVf9620"
+  ],
+  "note": "The measurements span 4.04 days. This short arc leaves the long-term trajectory uncertain. Additional dates would test the linkage beyond the reported interval.",
+  "pair_total": 0,
+  "pairs": 0,
+  "peak": 0.28695160081713084,
+  "q": 2.479945828205042,
+  "r": 2.5507362578629134,
+  "record": "AD-0054",
+  "reports": 8,
+  "rms": 0.16789805756502374,
+  "single_total": 4,
+  "singles": 4,
+  "span_days": 4.039258999750018,
+  "start": "2026-11-07",
+  "test_note": "The largest measured prediction error came from withholding Nov 7. Its peak was 0.364″. Paired omissions were not run on this four-date sample.",
+  "title": "MVbE404 over four November dates",
+  "worst_pair": 0,
+  "worst_single": 0.3640585916248084
+}
