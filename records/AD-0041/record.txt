@@ -1,0 +1,12 @@
+AD-0041    /    EVIDENCE COMMITMENT
+Proposed minor-planet identification
+
+Author       Arius Desai
+Version      1
+Algorithm    SHA-256
+Digest       1570274c87da428f4cc87e2169be54185adc571e364a873d4477121958410678
+
+This digest identifies the exact evidence archive for record AD-0041.
+AD-0041 is an author-assigned record identifier.
+
+Arius Desai asserts authorship of the proposed identification and orbital reconstruction. Arius Desai expressly reserves all claims to priority, discovery credit and eligibility to propose a name under the applicable MPC and IAU rules.
