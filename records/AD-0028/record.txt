@@ -1,0 +1,12 @@
+AD-0028    /    EVIDENCE COMMITMENT
+Proposed minor-planet identification
+
+Author       Arius Desai
+Version      1
+Algorithm    SHA-256
+Digest       471c92a425650987ed19ca2f8e4b100ce6489be84dd9ceb9997e34611f7da6f7
+
+This digest identifies the exact evidence archive for record AD-0028.
+AD-0028 is an author-assigned record identifier.
+
+Arius Desai asserts authorship of the proposed identification and orbital reconstruction. Arius Desai expressly reserves all claims to priority, discovery credit and eligibility to propose a name under the applicable MPC and IAU rules.
