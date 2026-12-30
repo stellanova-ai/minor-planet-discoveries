@@ -1,0 +1,33 @@
+{
+  "a": 5.365126088116946,
+  "author": "Arius Desai",
+  "case": "MDJD267",
+  "dates": 4,
+  "e": 0.1288413109750878,
+  "end": "2026-02-23",
+  "epoch_jd_tdb": 2461093.24781516,
+  "i": 3.4522450506671056,
+  "labels": [
+    "MDJD267",
+    "MDJD267",
+    "MDKD165",
+    "MDM9511"
+  ],
+  "note": "This short arc constrains the observed path more tightly than the long-term orbit. More observing dates would help distinguish nearby solutions.",
+  "pair_total": 0,
+  "pairs": 0,
+  "peak": 0.24894137183599171,
+  "q": 4.6738762093773145,
+  "r": 4.67552819523469,
+  "record": "AD-0036",
+  "reports": 8,
+  "rms": 0.12935182999805736,
+  "single_total": 4,
+  "singles": 4,
+  "span_days": 4.032823999878019,
+  "start": "2026-02-19",
+  "test_note": "The largest measured prediction error came from withholding Feb 23. Its peak was 1.254″. Paired omissions were not run on this four-date sample.",
+  "title": "MDJD267 across 4 dates at Lenghu",
+  "worst_pair": 0,
+  "worst_single": 1.2535815782790272
+}
