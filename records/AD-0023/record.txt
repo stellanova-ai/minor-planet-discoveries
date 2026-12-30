@@ -1,0 +1,12 @@
+AD-0023    /    EVIDENCE COMMITMENT
+Proposed extension of SkyDex DT1
+
+Author       Arius Desai
+Version      1
+Algorithm    SHA-256
+Digest       d867d004e0c83a82acf49918860ad8d60b315c76545f984d9d77fef223e20c31
+
+This digest identifies the exact evidence archive for record AD-0023.
+AD-0023 is an author-assigned record identifier.
+
+SkyDex proposed DT1 using the original nine Subaru tracklets. Arius Desai proposes adding H504276 and H504287 and takes responsibility for this extension and orbital reconstruction. The original observing teams retain credit for the measurements. The Minor Planet Center determines acceptance, designation and discovery credit.
