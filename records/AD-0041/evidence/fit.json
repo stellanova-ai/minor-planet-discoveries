@@ -1,0 +1,33 @@
+{
+  "a": 3.022348227656437,
+  "author": "Arius Desai",
+  "case": "MVeH649",
+  "dates": 4,
+  "e": 0.25493198139267165,
+  "end": "2026-11-11",
+  "epoch_jd_tdb": 2461355.1964092683,
+  "i": 24.121877668278387,
+  "labels": [
+    "MVeH649",
+    "MVeH649",
+    "OVe0736",
+    "OVf4112"
+  ],
+  "note": "This short arc constrains the observed path more tightly than the long-term orbit. More observing dates would help distinguish nearby solutions.",
+  "pair_total": 0,
+  "pairs": 0,
+  "peak": 0.21725803459530385,
+  "q": 2.251855005521352,
+  "r": 2.8883402476636886,
+  "record": "AD-0041",
+  "reports": 11,
+  "rms": 0.11858025835908688,
+  "single_total": 4,
+  "singles": 4,
+  "span_days": 6.054223999846727,
+  "start": "2026-11-05",
+  "test_note": "The largest measured prediction error came from withholding Nov 5. Its peak was 1.036″. Paired omissions were not run on this four-date sample.",
+  "title": "MVeH649 across 4 dates at Lenghu",
+  "worst_pair": 0,
+  "worst_single": 1.0361733026858986
+}
