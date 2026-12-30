@@ -1,0 +1,12 @@
+AD-0036    /    EVIDENCE COMMITMENT
+Proposed minor-planet identification
+
+Author       Arius Desai
+Version      1
+Algorithm    SHA-256
+Digest       4c465fc702f5335b62a39bb44c8bbf8da47b2fe0f3cb6417d7345468236120bd
+
+This digest identifies the exact evidence archive for record AD-0036.
+AD-0036 is an author-assigned record identifier.
+
+Arius Desai asserts authorship of the proposed identification and orbital reconstruction. Arius Desai expressly reserves all claims to priority, discovery credit and eligibility to propose a name under the applicable MPC and IAU rules.
