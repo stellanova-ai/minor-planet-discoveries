@@ -1,0 +1,33 @@
+{
+  "a": 2.7088936942711226,
+  "author": "Arius Desai",
+  "case": "MT7J785",
+  "dates": 4,
+  "e": 0.04396098194905041,
+  "end": "2026-10-09",
+  "epoch_jd_tdb": 2461322.1558116185,
+  "i": 13.23070813318175,
+  "labels": [
+    "MT7J785",
+    "MTAJ909",
+    "MT7J785",
+    "MTAJ909"
+  ],
+  "note": "This short arc constrains the observed path more tightly than the long-term orbit. More observing dates would help distinguish nearby solutions.",
+  "pair_total": 0,
+  "pairs": 0,
+  "peak": 0.15450875211477957,
+  "q": 2.5898080674753734,
+  "r": 2.739174745774853,
+  "record": "AD-0037",
+  "reports": 8,
+  "rms": 0.11076175289764838,
+  "single_total": 4,
+  "singles": 4,
+  "span_days": 5.068935999646783,
+  "start": "2026-10-04",
+  "test_note": "The largest measured prediction error came from withholding Oct 4. Its peak was 0.410″. Paired omissions were not run on this four-date sample.",
+  "title": "MT7J785 across 4 dates at Lenghu",
+  "worst_pair": 0,
+  "worst_single": 0.41016743160189706
+}
