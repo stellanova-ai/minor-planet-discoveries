@@ -1,0 +1,12 @@
+AD-0032    /    EVIDENCE COMMITMENT
+Proposed minor-planet identification
+
+Author       Arius Desai
+Version      1
+Algorithm    SHA-256
+Digest       f9ee129c72ffbcc9080f4bd48320695d0141f0efe4144b0886a322e639a3cc71
+
+This digest identifies the exact evidence archive for record AD-0032.
+AD-0032 is an author-assigned record identifier.
+
+Arius Desai asserts authorship of the proposed identification and orbital reconstruction. Arius Desai expressly reserves all claims to priority, discovery credit and eligibility to propose a name under the applicable MPC and IAU rules.
