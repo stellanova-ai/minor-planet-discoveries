@@ -1,0 +1,12 @@
+AD-0029    /    EVIDENCE COMMITMENT
+Proposed minor-planet identification
+
+Author       Arius Desai
+Version      1
+Algorithm    SHA-256
+Digest       fd955a6958c6efbbb4326cde589034c9588e35dd1c287597d79244024a44fce5
+
+This digest identifies the exact evidence archive for record AD-0029.
+AD-0029 is an author-assigned record identifier.
+
+Arius Desai asserts authorship of the proposed identification and orbital reconstruction. Arius Desai expressly reserves all claims to priority, discovery credit and eligibility to propose a name under the applicable MPC and IAU rules.
