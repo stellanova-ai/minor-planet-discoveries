@@ -1,0 +1,33 @@
+{
+  "a": 5.872158631006488,
+  "author": "Arius Desai",
+  "case": "MDJC660",
+  "dates": 4,
+  "e": 0.27480855249094416,
+  "end": "2026-02-23",
+  "epoch_jd_tdb": 2461091.391665901,
+  "i": 7.479055299709563,
+  "labels": [
+    "ODH1685",
+    "MDJC660",
+    "MDJC660",
+    "MDMC545"
+  ],
+  "note": "The measurements span 5.07 days. This short arc leaves the long-term trajectory uncertain. Additional dates would test the linkage beyond the reported interval.",
+  "pair_total": 0,
+  "pairs": 0,
+  "peak": 0.3842544709473964,
+  "q": 4.25843921762239,
+  "r": 4.6195693982259725,
+  "record": "AD-0050",
+  "reports": 9,
+  "rms": 0.20370879430516595,
+  "single_total": 4,
+  "singles": 4,
+  "span_days": 5.068147999700159,
+  "start": "2026-02-18",
+  "test_note": "The largest measured prediction error came from withholding Feb 23. Its peak was 1.955″. Paired omissions were not run on this four-date sample.",
+  "title": "MDJC660 over four February dates",
+  "worst_pair": 0,
+  "worst_single": 1.9552326390409889
+}
