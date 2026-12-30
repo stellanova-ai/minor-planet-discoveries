@@ -1,0 +1,12 @@
+parameter,value,formal_sigma,unit
+epoch_tdb,2457576.8229223858,,JD
+heliocentric_distance,37.3837519251,0.001279085,au
+semimajor_axis,64.7186599327,0.06388233,au
+eccentricity,0.423555199235,0.0009474192,dimensionless
+inclination,17.7438125509,0.002347786,deg
+ascending_node,182.168402307,0.001369546,deg
+argument_of_perihelion,163.32152007,1.125732,deg
+mean_anomaly,2.47810175887,0.4072763,deg
+perihelion_distance,37.3067350307,0.02466599,au
+aphelion_distance,92.1305848347,0.152186,au
+period,520.65791697,0.7708945,Julian year
