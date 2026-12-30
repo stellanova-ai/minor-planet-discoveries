@@ -1,0 +1,33 @@
+{
+  "a": 3.25171989235401,
+  "author": "Arius Desai",
+  "case": "MT9L382",
+  "dates": 4,
+  "e": 0.14242016407237287,
+  "end": "2026-10-09",
+  "epoch_jd_tdb": 2461321.7731108144,
+  "i": 12.351434910236877,
+  "labels": [
+    "MTAM773",
+    "MT9L382",
+    "C1GQD45",
+    "MTAM773"
+  ],
+  "note": "The measurements span 4.10 days. This short arc leaves the long-term trajectory uncertain. Additional dates would test the linkage beyond the reported interval.",
+  "pair_total": 0,
+  "pairs": 0,
+  "peak": 0.35814587416409893,
+  "q": 2.788609411767553,
+  "r": 2.9870619904280566,
+  "record": "AD-0052",
+  "reports": 10,
+  "rms": 0.21583782062142395,
+  "single_total": 4,
+  "singles": 4,
+  "span_days": 4.101724999956787,
+  "start": "2026-10-05",
+  "test_note": "The largest measured prediction error came from withholding Oct 5. Its peak was 0.704″. Paired omissions were not run on this four-date sample.",
+  "title": "Four dates from Lenghu and Kitt Peak",
+  "worst_pair": 0,
+  "worst_single": 0.7038113678720969
+}
