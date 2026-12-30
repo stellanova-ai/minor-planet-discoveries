@@ -1,0 +1,12 @@
+AD-0024    /    EVIDENCE COMMITMENT
+Proposed minor-planet identification
+
+Author       Arius Desai
+Version      1
+Algorithm    SHA-256
+Digest       c3b1cd2b276a0a06da6836e5e63df0e513a7c0e3202e64022d272df1ad240f56
+
+This digest identifies the exact evidence archive for record AD-0024.
+AD-0024 is an author-assigned record identifier.
+
+Arius Desai asserts authorship of the proposed identification and orbital reconstruction. Arius Desai expressly reserves all claims to priority, discovery credit and eligibility to propose a name under the applicable MPC and IAU rules.

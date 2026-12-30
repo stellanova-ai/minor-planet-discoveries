@@ -28,6 +28,7 @@ A register of minor-planet identifications and supporting evidence. Each entry c
 | [AD-0021](records/AD-0021/README.md) | Arius Desai | Proposed cross-apparition association |
 | [AD-0022](records/AD-0022/README.md) | Arius Desai | Proposed identification |
 | [AD-0023](records/AD-0023/README.md) | Arius Desai | Proposed extension of SkyDex DT1 |
+| [AD-0024](records/AD-0024/README.md) | Arius Desai | Evidence commitment |
 
 The SHA-256 digest binds each record to a specific evidence archive. The Minor Planet Center assigns official designations and discovery credit.
 
